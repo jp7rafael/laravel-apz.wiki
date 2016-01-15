@@ -1,10 +1,14 @@
 ## Bootstrap
 
+Bootstrap é framework para desenvolvimento HTML, CSS e JS responsivo.
+
 ##### Install Node
 
 ```bash
 brew install node
 ```
+
+NodeJS é um interpretador JavaScript back-end que utilizaremos para rodar Bower, Gulp e Laravel elixir.
 
 ##### Add Bower, move Gulp to dependencies and set cache directories
 
@@ -29,6 +33,7 @@ nano package.json
 ```bash
 npm install
 ```
+Npm é gerenciador de dependências para Node.
 
 ##### Install Bower and Gulp globally to simplify development
 
@@ -36,6 +41,8 @@ npm install
 npm install -g bower
 npm install -g gulp
 ```
+
+Bower é um gerenciador de dependências JavaScript front-end.
 
 ##### Create Bower file (or bower init)
 
@@ -70,6 +77,7 @@ nano bower.json
 ```bash
 bower install bootstrap-sass --save
 ```
+O parâmentro save é utilizado para colocar a dependência no arquivo bower.json. Caso contrário ele apenas instalaria o pacote.
 
 ##### Uncomment Bootstrap line and change to Bower path
 
@@ -103,11 +111,16 @@ elixir(function(mix) {
 });
 ```
 
+Aqui escrevemos as instruções para a compilação dos assets (JS e estilos).
+
+BowerFiles é usado para atribuir para o mix os caminhos padrões de todos pacotes especificados no bower.json, caso contrário teríamos que colocá-los manualmente.
+
 ##### Compile assets
 
 ```bash
 gulp
 ```
+Efetivamos a compilação dos assets.
 
 ##### Create views shared folder
 
@@ -187,6 +200,7 @@ echo "/bower_components" >> .gitignore
 echo "/public/js/*" >> .gitignore
 echo "/public/css/" >> .gitignore
 ```
+Não é boa prática controlar a versão de arquivos gerados.
 
 ##### Add Bootstrap to Git
 
