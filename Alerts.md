@@ -31,6 +31,8 @@ nano app/Http/Controllers/ArticlesController.php
 
 ```
 
+As aplicações Web não mantem um estado (stateless), a sessão é uma forma de manter a informação por mais de uma requisição. Aqui a utilizamos para guardar o feedback de uma ação.
+
 ##### Add flash messages on authors controller
 
 ```bash
@@ -88,6 +90,8 @@ nano resources/views/shared/alert.blade.php
 @endif
 ```
 
+$errors é uma váriavel que contém os erros de validação de uma determinada Form Request.
+
 ##### Add alert partial to articles and authors index
 
 ```bash
@@ -105,6 +109,7 @@ nano resources/views/authors/index.blade.php
 ##### Add alert partial to articles and authors form
 
 ```bash
+
 nano resources/views/articles/form.blade.php; \
 nano resources/views/authors/form.blade.php
 ```
