@@ -146,6 +146,8 @@ Aqui definimos os mátodos REST para manipulação dos dados de uma artigo:
 * Update - Atualiza um artigo.
 * Destroy - Remove um artigo.
 
+Por padrão o retorno de um model é exibido com JSON.
+
 ##### Add routes for articles
 
 ```bash

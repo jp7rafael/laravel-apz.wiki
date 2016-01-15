@@ -1,5 +1,7 @@
 ## CRUD Views
 
+Uma view é a representação visual da informação.
+
 ##### Add HTML returns in articles controller
 
 ```bash
@@ -86,6 +88,8 @@ class ArticlesController extends Controller
 }
 ```
 
+Adicionamos código para chamar as views necessárias ou redirecionar para a listagem de artigos.
+
 ##### Create articles views folder
 
 ```bash
@@ -120,6 +124,9 @@ nano resources/views/articles/index.blade.php
     @endforeach
 </table>
 ```
+
+* link_to_route cria um link para uma determinado rota.
+* Form open e close gera o HTML do formulário.
 
 ##### Create view for show action
 
