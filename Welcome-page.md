@@ -32,6 +32,8 @@ Route::get('/', function () {
 });
 ```
 
+Para simplificar não iremos criar um controller para a página de Welcome, manteremos rota.
+
 ##### Run the server
 
 ```bash
