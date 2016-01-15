@@ -6,6 +6,8 @@
 php artisan make:request ArticleRequest
 ```
 
+Uma Form request é uma classe que contém a lógica das validações. 
+
 ##### Add validations rules and change authorize to return true
 
 ```bash
@@ -29,6 +31,8 @@ nano app/Http/Requests/ArticleRequest.php
     ...
 ```
 
+As lógicas de validação são separadas por "|". Existem várias regras de validação [disponíveis] (https://laravel.com/docs/5.1/validation#available-validation-rules).
+
 ##### Change articles controller to use article request
 
 ```bash
@@ -51,6 +55,8 @@ class ArticlesController extends Controller
     ...
 }
 ```
+
+No lugar da request genérica estamos utilizando a que acamos de criar que contém a validação dos campos para o nosso modelo.
 
 ##### Try to create invalid article using cURL
 
