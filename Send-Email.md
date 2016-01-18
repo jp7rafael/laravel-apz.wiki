@@ -26,6 +26,8 @@ class ArticleMailer
 }
 ```
 
+Mailers é a estrutura que criamos para isolar a lógica de envio de e-mails.
+
 ##### Create article mailer recommendation view
 
 ```bash
@@ -161,6 +163,8 @@ class RecommendationsController extends Controller
 
 ```
 
+Observe que ao colocar nosso mailer como parâmetro, o framework se encarregará de criar um novo objeto com a classe ArticleMailer.
+
 ##### Create recommendations routes
 
 ```bash
@@ -171,6 +175,8 @@ nano app/Http/routes.php
 ...
 Route::resource('articles.recommendations', 'RecommendationsController', ['only' => ['create', 'store']]);
 ```
+
+Estamos restrigindo as rotas porque não utilizaremos as demais.
 
 ##### Restart the server
 
