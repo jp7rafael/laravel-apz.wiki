@@ -12,17 +12,25 @@ Mail::queue('emails.article', ['article' => $article], function ($message) use (
 ...
 ```
 
+Enviar e-mails diretamente na aplicação é uma tarefa que pode consumir um grande tempo, visto que depende de uma requisição externa para envio da menssagem. Por isso, uma boa prática é fazer com que está tarefa seja processada mais tarde em segundo plano.
+
+Para isso salvamos nossa tarefa em uma fila de Jobs a serem realizados. Quando o job é completado ele é removido da fila. Caso ele falhe ele será reinserido na fila para uma nova tentaiva, quando atinge o número máximo de tentativas ele também é removido da fila.
+
 ##### Install Redis server
 
 ```bash
 brew install redis
 ```
 
+Redis é um tipo de servidor para armazenamento de dados, que utiliza o modelo chave-valor para armazenamento dos dados. Aqui o utilizaremos para guardar a fila de jobs.
+
 ##### Add Redis to Laravel
 
 ```bash
 composer require predis/predis
 ```
+
+predis é um cliente Redis para PHP.
 
 ##### Set Redis as queue driver
 
@@ -49,6 +57,8 @@ nano config/queue.php
 ...
 ```
 
+Laravel necessita de uma tabela no banco de dados para armazenar os Jobs que já ultrapassaram o número máximo de tentativas.
+
 ##### Create failed jobs table
 
 ```bash
@@ -74,6 +84,8 @@ redis-server
 ```bash
 php artisan queue:listen
 ```
+
+Commando responsável por processar o jobs que estão na fila.
 
 ##### Before running verify if you have this article
 
