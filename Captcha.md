@@ -1,10 +1,14 @@
 ## Captcha
 
+Captcha é teste cognitivo para diferenciar um humano de um computador.
+
 ##### Add Recaptcha package using composer
 
 ```bash
 composer require greggilbert/recaptcha
 ```
+
+Recaptcha é uma implementação do sistema de captcha.
 
 ##### Add recaptcha provider and facade on the configuration
 
@@ -64,6 +68,8 @@ nano app/Http/Requests/RecommendationRequest.php
 ...
 ```
 
+Validação necessária para verificar se o captcha foi preenchido corretamente.
+
 ##### Add recaptcha to recommendation view
 
 ```bash
@@ -94,6 +100,8 @@ nano .env
 RECAPTCHA_PUBLIC_KEY=YourCaptchaPublicKey
 RECAPTCHA_PRIVATE_KEY=YourCaptchaPrivateKey
 ```
+
+É o código gerado para sua aplicação ter permissão para o usar o sistema recaptcha ([mais informações] (https://www.google.com/recaptcha)).
 
 ##### Run the server
 
