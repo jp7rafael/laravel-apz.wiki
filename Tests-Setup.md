@@ -15,6 +15,8 @@ if (!empty($argv) && in_array('--env=testing', $argv)) {
 return $app;
 ```
 
+Estamos carregando as variáveis de ambiente do .env.testing ao invés .env (padrão). Assim, conseguimos diferenciar as configurações para o ambiente de teste quando necessário.
+
 ##### Copy env file for test environment
 
 ```bash
@@ -33,13 +35,9 @@ APP_ENV=testing
 SQLITE_FILE=testing.sqlite
 ```
 
-##### Set git to ignore .env.testing
+É uma boa prática ter um banco de dados apenas para testes, para garantir melhor isolamento dos dados durantes os testes.
 
-```bash
-echo ".env.testing" >> .gitignore
-```
-
-##### Change database with environment
+##### Change database with environment variable
 
 ```bash
 nano config/database.php
@@ -73,11 +71,15 @@ php artisan migrate --env=testing
 composer require doctrine/dbal
 ```
 
+Dbal é uma abstração para a camada de banco de dados, visando facilitar sua manipulação. Utilizaremos a função truncate dessa biblioteca.
+
 ##### Generate command to truncate database
 
 ```bash
 php artisan make:console DbTruncate --command=db:truncate
 ```
+
+O objetivo desse comando é garantir um estado inicial vazio para o banco de dados.
 
 ##### Add truncate behavior and description
 
@@ -120,6 +122,8 @@ class DbTruncate extends Command
 }
 ```
 
+Para evitar perda acidental de dados só executaremos o commando somente em ambiente de testes.
+
 ##### Add db:truncate command to the app
 
 ```bash
@@ -140,11 +144,15 @@ class Kernel extends ConsoleKernel
 }
 ```
 
+Registramos o commando para o disponibilizar para uso através do "php artisan".
+
 ##### Add Codeception package with composer
 
 ```bash
 composer require codeception/codeception --dev
 ```
+
+Codeception é um framework para testes em PHP.
 
 ##### Generate basic Codeception files
 
@@ -167,6 +175,8 @@ modules:
         - \Helper\Unit
 ```
 
+Habilitando o modulo do Laravel 5 no Codeception permite uma integração do framework nos testes.
+
 ##### Add Laravel5 and Rest modules for functional tests
 
 ```bash
@@ -185,6 +195,8 @@ modules:
            url: 'http://localhost:8000'
         - \Helper\Functional
 ```
+
+A opção cleanup marcada com "false" evita que as queries no banco de dados sejam executadas como transações e desfeitas após cada teste.
 
 ##### Verify if everything is ok
 
