@@ -1,6 +1,6 @@
 ## Asynchronous External Content
 
-##### Create placeholder to show weather in the navbar
+##### Create placeholder to show weather information in the navbar
 
 ```bash
 nano resources/views/shared/nav.blade.php
@@ -31,6 +31,8 @@ function loadWeather() {
   });
 }
 ```
+
+Utilizamos AJAX (getJSON) devido sua capacidade de carregar o conteúdo de forma assincrona. Assim, a página não fica esperando uma requisição externa para ser carrega. Afinal, não podemos garantir que o servidor externo responderá, nem o tempo que irá demorar para completar essa ação.
 
 ##### Call the api function when load the page
 
