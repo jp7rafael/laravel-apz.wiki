@@ -1,5 +1,9 @@
 ## Cached External Content
 
+Cache é um armazenamento de dados em um fonte diferente da original com objetivo de acelerar o processo de recuperação dos dados. 
+
+Quando cacheamos os dados externos, podemos utilizá-los independentemente se o servidor externo esteja funcionando ou não.
+
 ##### Create model Api
 
 ```bash
@@ -36,6 +40,12 @@ class WeatherApi
 }
 ```
 
+Carbon é biblioteca de manipulação de datas.
+
+O método get de cache lê o valor do cache.
+
+O método forever de cache permite que o armazenamento dos dados no cache sem um tempo de expiração.
+
 ##### Generate weather service provider
 
 ```bash
@@ -68,6 +78,8 @@ class WeatherProvider extends ServiceProvider
     ...
 }
 ```
+
+Utilizamos o view composer para carregar os dados de tempo em nossa view.
 
 ##### Add weather service provider in the app
 
@@ -146,6 +158,8 @@ class WeatherUpdate extends Command
 }
 ```
 
+Este commando atualiza o cache dos dados de tempo utilizando nossa classe. 
+
 ##### Schedule weather update command
 
 ```bash
@@ -170,6 +184,8 @@ class Kernel extends ConsoleKernel
     }
 }
 ```
+
+Configuramos o commando para ser rodado automaticamente a cada uma hora.
 
 ##### Test weather update
 
@@ -202,6 +218,8 @@ nano .env
 ```bash
 CACHE_DRIVER=redis
 ```
+
+Por questão de performance utilizaremos o Redis para armazenar o cache.
 
 ##### Run redis server
 
