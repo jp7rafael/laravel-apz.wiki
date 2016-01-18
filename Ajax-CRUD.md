@@ -6,6 +6,9 @@
 bower install jquery --save
 bower install jquery-ujs --save
 ```
+JQuery é uma biblioteca JavaScript que simplifica as operações client side.
+
+JQuery UJS é um biblioteca de suporte a JavaScript não intrusivo. Tem como objetivo separar o JavaScript da estrutura front end.
 
 ##### Add template for ajax requests
 
@@ -32,6 +35,8 @@ nano resources/views/shared/modal.blade.php
     </div>
 </div>
 ```
+
+Modal é um modelo HTML de um dialogo popup.
 
 ##### Add modal and app scripts to HTML layout
 
@@ -73,6 +78,10 @@ class AppServiceProvider extends ServiceProvider
     ...
 ```
 
+Aqui manteremos o template HTML como padrão, mas adicionaremos a possibilidade de utilizar outro template se a requisição for AJAX.
+
+AJAX é uma maneira de enviar requisições assincronas utilizando o JavaScript. Removendo, assim, a necessidade de recarregar a página para completar a operação. 
+
 ##### Set data-remote true in the New Article button
 
 ```bash
@@ -87,6 +96,8 @@ nano resources/views/articles/index.blade.php
         'data-remote' => 'true' ]) !!}
     ...
 ```
+
+data-remote é a estrutura que ativa o funcionamento JavaScript não intrusivo. Com está variável marcada com "true", o JQuery UJS irá automáticamente enviar as requisições utilizando AJAX. 
 
 ##### Set data-remote dynamically for create article form
 
@@ -141,6 +152,10 @@ function toList(messages) {
 }
 ```
 
+Aqui estamos fazendo com que as respostas às requisições utilizando "data-remote" sejam inseridas dentro da modal.
+
+Também escondemos a modal quando a requisição de um formulário obteve código de sucesso, ou exibimos os erros quando há erros.
+
 ##### Add scripts in the gulpfile
 
 ```bash
@@ -154,6 +169,8 @@ elixir(function(mix) {
     mix.scriptsIn('', 'public/js/app.js');
 });
 ```
+
+Adicionamos nosso JavaScript na compilação dos assets.
 
 ##### Compile assets
 
