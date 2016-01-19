@@ -19,11 +19,15 @@ modules:
         - \Helper\Acceptance
 ```
 
+Para os testes de aceitação é necessário especificar o URL e o browser que será utlizado. Configuramos a mesma URL do artisan serve, e definimos o firefox como browser porque não necessita de configurações extras.
+
 ##### Install Selenium server with brew
 
 ```bash
 brew install selenium-server-standalone
 ```
+
+Selenium é uma ferramenta de automatização de teste via browser. Ele será responsável por manipular o browser assim como um usuário faria.
 
 ##### Add helper for create author and article
 
@@ -157,6 +161,10 @@ class ArticleCest
 }
 ```
 
+Esse teste segue a mesma ideia aprezentada nos testes funcionais para autor. Porém desta vez estamos lidando com os artigos e realizamos as operações pela interface. Aqui queremos validar todas as partes de nossa implementação, inclusive a view.
+
+Foram utilizados seletores CSS para localização dos elementos a serem manipulados.
+
 ##### Run redis server
 
 ```bash
@@ -207,6 +215,8 @@ vendor/bin/codecept run
 ...
 OK (10 tests, 10 assertions)
 ```
+
+Sempre executamos todos os testes quando há alguma alteração no sistema para garantir que todas as outras partes funcionam corretamente.
 
 ##### Add acceptance tests with Selenium to Git
 
