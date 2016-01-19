@@ -1,5 +1,7 @@
 ## Deploy with Forge
 
+Forge é uma plataforma que configura o servidor pensando em uma aplicação Laravel. Aqui faremos as mesmas configurações realizadas para o Heroku na interface do Forge.
+
 ##### Add bower install and gulp --production to composer.json
 
 ```bash
