@@ -18,6 +18,10 @@ nano composer.json
     ...
 ```
 
+Estamos adicionando o comando compile ao composer. Este comando é utilizado pelo Heroku para instalar e compilar as dependências front-end.
+
+Você também pode rodar o comando "composer compile" no terminal em seu ambiente local.
+
 ```bash
 composer update
 ```
@@ -45,11 +49,15 @@ nano config/database.php
     ...
 ```
 
+O servidor redis que utilizaremos no Heroku não tem a configuração padrão do redis, até porque não é executado no mesmo ambiente que a aplicação.
+
 ##### Add procfile
 
 ```bash
 nano Procfile
 ```
+
+Procfile é um arquivo de especificação do que precisa ser executado para sua aplicação. Cada comando é executado em um dyno (um servidor) diferente.
 
 ```bash
 web: vendor/bin/heroku-php-apache2 public/
@@ -69,12 +77,16 @@ git commit -m "Add deploy with Heroku"
 heroku create
 ```
 
+O Heroku possui uma toolbelt que facilita a manipulação do app no servidor.
+
 ##### Set buildpacks (Node must be the first)
 
 ```bash
 heroku buildpacks:set https://github.com/heroku/heroku-buildpack-php
 heroku buildpacks:add --index 1 https://github.com/heroku/heroku-buildpack-nodejs
 ```
+
+Aqui defimos quais linguagens utilizaremos em nosso servidor. Configuramos o NodeJS para executar primeiro para rodar antes do comando composer compile.
 
 ##### Get host name
 
@@ -94,6 +106,10 @@ open https://www.google.com/recaptcha/admin#list
 heroku addons:create heroku-postgresql:hobby-dev
 heroku addons:create heroku-redis:hobby-dev
 ```
+
+Heroku addons são serviços que possuem um integração com o servidor do Heroku.
+
+Utilizaremos o heroku-postgresql como nosso banco de dados e heroku-redis como nosso servidor redis.
 
 ##### Get Postgres and Redis connection info
 
@@ -144,11 +160,17 @@ git push heroku master
 heroku run php artisan migrate
 ```
 
+Cada push para o Heroku será o deploy de uma nova versão da aplicação.
+
+Como o banco de dados está vazio precisamos rodar as migrações.
+
 ##### Start worker dyno
 
 ```bash
 heroku ps:scale worker=1
 ```
+
+O Web é iniciado por padrão, mas o worker temos que iniciar manualmente. Podemos iniciar varias instâncias tanto para o servidor web, quanto para o worker.
 
 ##### Add scheduler to run commands on every hour
 
@@ -156,6 +178,8 @@ heroku ps:scale worker=1
 heroku addons:create scheduler:standard
 heroku addons:open scheduler
 ```
+
+Precisamos que o comando que atualiza a temperatura sejá executado de tempos em tempos para garantir que as informações estejam atualizadas.
 
 ```bash
 php artisan schedule:run
@@ -175,5 +199,7 @@ heroku open
 heroku addons:create papertrail
 heroku addons:open papertrail
 ```
+
+Papertrail é uma plataforma que facilita a visualização dos logs da aplicação.
 
 ##### Next step: [Deploy with Forge](https://github.com/jp7internet/laravel-apz/wiki/Deploy-with-Forge)
