@@ -263,6 +263,8 @@ bower install --config.interactive=false
 ## Compile assets
 gulp --production
 
+Quando executamos o gulp com o parâmetro production estamos permitindo a minificação dos arquivos. Minificação é uma técnica que remove todos os carecteres não necessários, como espaços em branco, novas linas, comentários, etc. Ele faz com que os arquivos possuam um tamanho menor, porém deixa mais difícil a depuração do código.
+
 ## Database
 touch storage/testing.sqlite
 php artisan migrate --env=testing
