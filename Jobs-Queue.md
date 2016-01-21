@@ -57,7 +57,7 @@ nano config/queue.php
 ...
 ```
 
-Laravel necessita de uma tabela no banco de dados para armazenar os Jobs que já ultrapassaram o número máximo de tentativas.
+Laravel necessita de uma tabela no banco de dados para armazenar os Jobs que já ultrapassaram o número máximo de tentativas sem sucesso.
 
 ##### Create failed jobs table
 
@@ -85,7 +85,7 @@ redis-server
 php artisan queue:listen
 ```
 
-Commando responsável por processar o jobs que estão na fila.
+Comando responsável por processar o jobs que estão na fila.
 
 ##### Before running verify if you have this article
 

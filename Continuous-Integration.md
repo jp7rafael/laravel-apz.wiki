@@ -48,7 +48,7 @@ nano composer.json
 
 C3 é uma extensão para o Codeception que permite fazer a cobertura do código em um servidor remoto. Ele fará uso do xdebug para verificar quais linhas do código foram executadas, mesmo o código rodando de forma separada da suíte de testes.
 
-post-install-cmd é o lugar aonde definimos os commandos que serão executados após o composer install. Estamos copiando o script C3 para raiz do projeto, pois é aonde ele foi pensado para funcionar.
+post-install-cmd é o lugar aonde definimos os comandos que serão executados após o composer install. Estamos copiando o script C3 para raiz do projeto, pois é aonde ele foi pensado para funcionar.
 
 ##### Install c3
 

@@ -1,6 +1,6 @@
 ## Captcha
 
-Captcha é teste cognitivo para diferenciar um humano de um computador.
+Captcha é teste cognitivo para diferenciar um humano de um computador, utilizado como ferramenta anti-spam.
 
 ##### Add Recaptcha package using composer
 
@@ -101,7 +101,7 @@ RECAPTCHA_PUBLIC_KEY=YourCaptchaPublicKey
 RECAPTCHA_PRIVATE_KEY=YourCaptchaPrivateKey
 ```
 
-É o código gerado para sua aplicação ter permissão para o usar o sistema recaptcha ([mais informações] (https://www.google.com/recaptcha)).
+É a chave gerada para sua aplicação ter permissão para o usar o sistema recaptcha ([mais informações] (https://www.google.com/recaptcha)).
 
 ##### Run the server
 

@@ -40,9 +40,7 @@ class WeatherApi
 }
 ```
 
-Carbon é biblioteca de manipulação de datas.
-
-O método get de cache lê o valor do cache.
+Carbon é uma biblioteca de manipulação de datas.
 
 O método forever de cache permite que o armazenamento dos dados no cache sem um tempo de expiração.
 
@@ -158,7 +156,7 @@ class WeatherUpdate extends Command
 }
 ```
 
-Este commando atualiza o cache dos dados de tempo utilizando nossa classe. 
+Este comando atualiza o cache dos dados de tempo utilizando nossa classe. 
 
 ##### Schedule weather update command
 
@@ -185,7 +183,7 @@ class Kernel extends ConsoleKernel
 }
 ```
 
-Configuramos o commando para ser rodado automaticamente a cada uma hora.
+Configuramos o comando para ser rodado automaticamente a cada uma hora.
 
 ##### Test weather update
 

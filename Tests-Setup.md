@@ -122,7 +122,7 @@ class DbTruncate extends Command
 }
 ```
 
-Para evitar perda acidental de dados só executaremos o commando somente em ambiente de testes.
+Para evitar perda acidental de dados só executaremos o comando somente em ambiente de testes.
 
 ##### Add db:truncate command to the app
 
@@ -144,7 +144,7 @@ class Kernel extends ConsoleKernel
 }
 ```
 
-Registramos o commando para o disponibilizar para uso através do "php artisan".
+Registramos o comando para o disponibilizar para uso através do "php artisan".
 
 ##### Add Codeception package with composer
 
