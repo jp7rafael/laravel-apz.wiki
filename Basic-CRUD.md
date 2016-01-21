@@ -6,7 +6,9 @@
 php artisan make:model Article --migration
 ```
 
-Comando que gera o modelo (entidade que representa os dados e as regras de negócio) e a migração (arquivo que ajuda no controle de versão da estrutura do banco de dados).
+Comando que gera:
+* Modelo: entidade que representa os dados e as regras de negócio.
+* Migração do modelo: arquivo que ajuda no controle de versão da estrutura do banco de dados.
 
 ##### Add custom fields to migration up
 
@@ -28,7 +30,9 @@ nano database/migrations/*create_articles_table.php
     ...
 ```
 
-Adicionamos os campos que precisamos para guardar os dados do artigo. Timestamps cria os campos que armazenam as datas de criação e atualização de um registro.
+Adicionamos os campos que precisamos para guardar os dados do artigo.
+
+Timestamps cria os campos que armazenam as datas de criação e atualização de um registro.
 
 ##### Migrate database
 
@@ -51,7 +55,7 @@ class Article extends Model
 }
 ```
 
-Definimos os campos que podem ser alterados.
+Definimos os campos que podem ser alterados fora do modelo.
 
 ##### Create article using console
 
@@ -71,7 +75,8 @@ App\Article::create(['title' => 'Article Title', 'content' => 'Article Content']
 php artisan make:controller ArticlesController
 ```
 
-Comando que cria um controller (responsável pela comunicação entre o model e a view) em branco.
+O comando cria:
+* Controller: responsável pela comunicação com o model e a view.
 
 ##### Add articles model bind
 
@@ -137,11 +142,11 @@ class ArticlesController extends Controller
 
 }
 ```
-Aqui estamos utilizando o model bind definido no passo anterior. Então, quando ocorrer uma requisição a articles/1, laravel irá criar um objeto ($article) do tipo artigo cujo ID seja 1.
+Aqui estamos utilizando o model bind definido no passo anterior. Então, quando ocorrer uma requisição a articles/1, o framework irá criar um objeto ($article) do tipo artigo cujo ID seja 1.
 
-Aqui definimos os mátodos REST para manipulação dos dados de uma artigo:
+Aqui definimos os métodos REST para manipulação dos dados de uma artigo:
 * Index - Exibe todos artigos.
-* Strore - Cria uma artigo.
+* Store - Cria uma artigo.
 * Show - Exibe um artigo.
 * Update - Atualiza um artigo.
 * Destroy - Remove um artigo.
@@ -157,7 +162,7 @@ nano app/Http/routes.php
 ```php
 Route::resource('articles', 'ArticlesController');
 ```
-Rotas são um mapeamento entre a URL e o método do controller. Com o método resource definimos todas as rotas REST.
+Rotas são um mapeamento entre a URL e o método do controller. Utilizando resource definimos todas as rotas REST.
 
 ##### Start the server
 

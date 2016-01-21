@@ -88,6 +88,7 @@ MAIL_ADDRESS=youruser@yourmail.com
 MAIL_NAME="Laravel Apz"
 MAIL_PRETEND=true
 ```
+Quando mail pretend está ativado os e-mails não serão enviados, ao invés disso será apenas registrado no log os envios.
 
 ##### Send recommendation using console
 

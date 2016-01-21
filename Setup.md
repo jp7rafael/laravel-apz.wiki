@@ -7,7 +7,9 @@ Abra o terminal para começarmos.
 ```bash
 composer create-project laravel/laravel laravel-apz --prefer-dist
 ```
-Composer é ferramenta de geraciamento de dependências para o PHP. O comando é utilizado para criar um projeto a partir do pacote do laravel. Laravel-apz é o nome dado ao projeto de nosso tutorial. Utilizamos o parâmetro "prefer-dist" porque queremos uma versão mais estável do pacote.
+Composer é ferramenta de geraciamento de dependências para o PHP. O comando é utilizado para criar um projeto a partir do pacote do laravel.
+
+Laravel-apz é o nome dado ao projeto de nosso tutorial. Utilizamos o parâmetro "prefer-dist" porque queremos a versão mais estável do pacote.
 
 ##### Enter in the app directory
 
@@ -37,7 +39,7 @@ nano config/database.php
 'default' => env('DB_CONNECTION', 'sqlite'),
 ```
 
-A fim de facilitar o processo utilizaremos o banco de dados SQLite. É um banco de dados grava as informações em um arquivo, então não será preciso instalar muita coisa.
+A fim de facilitar o processo utilizaremos o banco de dados SQLite. É um banco de dados que grava as informações em um arquivo, então não será preciso configurá-lo.
 
 ##### Create database
 
@@ -60,7 +62,7 @@ Não colocaremos no controle de versão os dados, porque eles são dinâmicos.
 composer require php:~5.5.0
 composer require laravelcollective/html
 ```
-Aqui definimos a versão do PHP que utilizaremos e instalamos o pacote para lidar com o HTML. Não existe um pacote com a mesma funnção dentro do Framework.
+Aqui definimos a versão do PHP que utilizaremos e instalamos o pacote para lidar com o HTML. Não existe um pacote com a mesma função dentro do Framework.
 
 ##### Add HTML and Forms helpers services providers and facades
 
@@ -99,7 +101,7 @@ nano app/Http/Middleware/VerifyCsrfToken.php
     }
 ```
 
-CSRF Token é uma tecnica utilizada para garantir que autenticidade da requisição, e assim evitar uma ataque [CSRF] (https://en.wikipedia.org/wiki/Cross-site_request_forgery). Para falicitar o processo não utilizaremos o token em requisições JSON.
+CSRF Token é uma tecnica utilizada para garantir que autenticidade da requisição, e assim evitar ataques [CSRF] (https://en.wikipedia.org/wiki/Cross-site_request_forgery). Para falicitar o processo não utilizaremos o token em requisições JSON.
 
 ##### Add options to configure log and url through env
 
@@ -114,7 +116,8 @@ nano config/app.php
     'log' => env('APP_LOG', 'single'),
     ...
 ```
-Definimos os nomes da variaveis de ambiente que definirão essas configurações.
+
+Definimos os nomes da variaveis de ambiente para essas configurações.
 
 ##### Start Laravel server
 

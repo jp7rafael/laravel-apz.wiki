@@ -33,8 +33,9 @@ nano database/migrations/*create_authors_table.php
     ...
 ```
 
-Temos que definir o relacionamento entre Autor e Artigo, para isso colocamos uma referência ao id Autor na tabela do Artigo.
-unsigned:  apenas valores positivos.
+Temos que definir o relacionamento entre Autor e Artigo, para isso colocamos uma referência aos ids dos Autores na tabela de Artigos.
+
+O método unsigned restringe a apenas valores positivos.
 
 O default é apenas para definir um valor padrão para os artigos já existentes na tabela. 
 

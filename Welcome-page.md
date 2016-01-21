@@ -32,7 +32,7 @@ Route::get('/', function () {
 });
 ```
 
-Para simplificar não iremos criar um controller para a página de Welcome, manteremos rota.
+Para simplificar não iremos criar um controller para a página de Welcome, manteremos na rota.
 
 ##### Run the server
 

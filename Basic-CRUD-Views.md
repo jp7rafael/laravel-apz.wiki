@@ -1,6 +1,6 @@
 ## CRUD Views
 
-Uma view é a representação visual da informação.
+Uma view controla a representação visual da informação.
 
 ##### Add HTML returns in articles controller
 
@@ -88,7 +88,7 @@ class ArticlesController extends Controller
 }
 ```
 
-Adicionamos código para chamar as views necessárias ou redirecionar para a listagem de artigos.
+Adicionamos código para renderizar as views necessárias ou redirecionar para a listagem de artigos.
 
 ##### Create articles views folder
 
@@ -125,7 +125,7 @@ nano resources/views/articles/index.blade.php
 </table>
 ```
 
-* link_to_route cria um link para uma determinado rota.
+* link_to_route cria um link para uma determinada rota.
 * Form open e close gera o HTML do formulário.
 
 ##### Create view for show action
@@ -171,6 +171,8 @@ nano resources/views/articles/edit.blade.php
 ```bash
 nano resources/views/articles/form.blade.php
 ```
+
+Um partial é uma maneira de dividir renderização em pedaços menores que uma view. Assim, podemos reaproveitá-lo em outras views.
 
 ```php
 <div>

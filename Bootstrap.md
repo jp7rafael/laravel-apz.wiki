@@ -1,6 +1,6 @@
 ## Bootstrap
 
-Bootstrap é framework para desenvolvimento HTML, CSS e JS responsivo.
+Bootstrap é framework para desenvolvimento front-end responsivo.
 
 ##### Install Node
 

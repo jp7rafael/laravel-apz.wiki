@@ -140,7 +140,7 @@ XML report generated in coverage.xml
 
 ##### Configure Code Climate
 
-Aqui vamos automatizar o code coverage utilizando o Code climate.
+Aqui vamos automatizar o code coverage utilizando o Code Climate.
 
 The follow steps require that you pushed your repository to GitHub.
 
@@ -158,7 +158,7 @@ open https://codeclimate.com/github/signup
 export CODECLIMATE_REPO_TOKEN=XXXXXXXXXXXXXXXX
 ```
 
-Identificação necessária para o projeto no code climate.
+Identificação necessária do projeto para o Code Climate.
 
 ##### Move code coverage report XML to Code Climate path
 

@@ -6,7 +6,9 @@
 php artisan make:request ArticleRequest
 ```
 
-Uma Form request é uma classe que contém a lógica das validações. 
+Uma form request é uma classe que contém a lógica das validações. 
+
+Validações são úteis para garantir que os dados salvos são válidos para sua aplicação.
 
 ##### Add validations rules and change authorize to return true
 
@@ -56,7 +58,7 @@ class ArticlesController extends Controller
 }
 ```
 
-No lugar da request genérica estamos utilizando a que acamos de criar que contém a validação dos campos para o nosso modelo.
+No lugar da request genérica estamos utilizando a que acamos de criar. Ela contém a validação dos campos para o nosso modelo.
 
 ##### Try to create invalid article using cURL
 

@@ -90,7 +90,7 @@ nano resources/views/shared/alert.blade.php
 @endif
 ```
 
-$errors é uma váriavel que contém os erros de validação de uma determinada Form Request.
+$errors é uma váriavel que contém os erros de validação de uma determinada Form Request (ArticleRequest ou AuthorRequest).
 
 ##### Add alert partial to articles and authors index
 

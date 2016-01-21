@@ -17,6 +17,7 @@ nano app/Providers/AppServiceProvider.php
     }
     ...
 ```
+
 View composer são métodos ou callbacks chamados quando uma view é renderizada. Aqui definimos que para todas as views o template deve ser renderizado.
 
 ##### Create template folder and template for HTML
@@ -38,7 +39,7 @@ nano resources/views/layouts/html.blade.php
 </html>
 ```
 
-yeld específica o ponto aonde a @section chamada content será renderizada.
+Yeld específica o ponto no qual o conteúdo de @section será renderizado.
 
 ##### Add the follow block to all views
 

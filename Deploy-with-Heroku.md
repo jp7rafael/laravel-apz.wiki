@@ -1,5 +1,7 @@
 ## Deploy with Heroku
 
+Deploy são todas as atividades necessárias para tornar sua aplicação disponível para uso em um servidor de aplicações. Pra realizar essa tarefa utilizaremos o Heroku (uma plataforma de automatização de deploy).
+
 ##### Add bower install and gulp --production to composer.json
 
 ```bash
@@ -110,6 +112,8 @@ heroku addons:create heroku-redis:hobby-dev
 Heroku addons são serviços que possuem um integração com o servidor do Heroku.
 
 Utilizaremos o heroku-postgresql como nosso banco de dados e heroku-redis como nosso servidor redis.
+
+O Heroku não tem suporte ao banco de dados SQLite, pois ele não possuí um sistema de dados persistente. A cada novo deploy para o Heroku, uma nova maquina é alocada para rodar a aplicação, e todos os dados são descartados.
 
 ##### Get Postgres and Redis connection info
 
