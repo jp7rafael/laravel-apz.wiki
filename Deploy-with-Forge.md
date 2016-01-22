@@ -101,9 +101,13 @@ composer compile --no-interaction --no-dev
 php artisan migrate --force
 ```
 
+Estamos passando os parâmetros no-interaction e force porque esses comandos rodarão de forma não supervisionada. 
+
 ##### Add worker with Redis to process queues
 
 ![Add worker with Redis to process queues](https://raw.githubusercontent.com/wiki/jp7internet/laravel-apz/images/forge-site-worker.png)
+
+Por padrão o Redis já está instalado no servidor do Forge.
 
 ##### Add scheduler to run commands on every hour
 

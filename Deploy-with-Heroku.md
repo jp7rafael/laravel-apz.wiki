@@ -1,6 +1,6 @@
 ## Deploy with Heroku
 
-Deploy são todas as atividades necessárias para tornar sua aplicação disponível para uso em um servidor de aplicações. Pra realizar essa tarefa utilizaremos o Heroku (uma plataforma de automatização de deploy).
+Deploy são todas as atividades necessárias para tornar sua aplicação disponível para uso em um servidor de aplicações. Para realizar essa tarefa utilizaremos o Heroku (uma plataforma de automatização de deploy).
 
 ##### Add bower install and gulp --production to composer.json
 
@@ -51,7 +51,7 @@ nano config/database.php
     ...
 ```
 
-O servidor redis que utilizaremos no Heroku não tem a configuração padrão do redis, até porque não é executado no mesmo ambiente que a aplicação.
+O servidor Redis que utilizaremos no Heroku não segue a configuração padrão do Redis, até porque não é executado no mesmo ambiente que a aplicação.
 
 ##### Add procfile
 
@@ -59,7 +59,7 @@ O servidor redis que utilizaremos no Heroku não tem a configuração padrão do
 nano Procfile
 ```
 
-Procfile é um arquivo de especificação do que precisa ser executado para sua aplicação. Cada comando é executado em um dyno (um servidor) diferente.
+Procfile é um arquivo de especificação do que precisa ser executado para sua aplicação. Cada comando roda em em um dyno (um servidor) diferente.
 
 ```bash
 web: vendor/bin/heroku-php-apache2 public/
@@ -88,7 +88,7 @@ heroku buildpacks:set https://github.com/heroku/heroku-buildpack-php
 heroku buildpacks:add --index 1 https://github.com/heroku/heroku-buildpack-nodejs
 ```
 
-Aqui defimos quais linguagens utilizaremos em nosso servidor. Configuramos o NodeJS para executar primeiro para rodar antes do comando composer compile.
+Aqui definimos quais linguagens utilizaremos em nosso servidor. Configuramos o NodeJS para executar primeiro, para que o NPM instale as dependências antes de rodar composer compile.
 
 ##### Get host name
 
@@ -183,7 +183,7 @@ heroku addons:create scheduler:standard
 heroku addons:open scheduler
 ```
 
-Precisamos que o comando que atualiza a temperatura sejá executado de tempos em tempos para garantir que as informações estejam atualizadas.
+Precisamos que o comando que atualiza a temperatura seja executado de tempos em tempos para garantir que as informações estejam atualizadas.
 
 ```bash
 php artisan schedule:run

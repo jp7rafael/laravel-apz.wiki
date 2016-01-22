@@ -1,10 +1,14 @@
 ## Update README
 
+O readme é a primeira imagem de seu projeto. É importante mante-lo atualizado pois ele ajudará as pessoas a entenderem e utilizarem seu projeto.
+
 ##### Insert continuous integration badges and some links
 
 ```bash
 nano README.md
 ```
+
+Readme.md é o arquivo que o Github mostrará na página inicial do projeto. Ele utiliza a linguagem markdown para sua construção.
 
 ```md
 # Laravel Apz
