@@ -1,6 +1,6 @@
 ## Cached External Content
 
-Cache é um armazenamento de dados em um fonte diferente da original com objetivo de acelerar o processo de recuperação dos dados. 
+Cache é um armazenamento de dados em uma fonte diferente da original com objetivo de acelerar o processo de recuperação dos dados. 
 
 Quando cacheamos os dados externos, podemos utilizá-los independentemente se o servidor externo esteja funcionando ou não.
 

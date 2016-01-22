@@ -177,7 +177,10 @@ nano app/Http/routes.php
 Route::resource('articles.recommendations', 'RecommendationsController', ['only' => ['create', 'store']]);
 ```
 
-Estamos restrigindo as rotas porque não utilizaremos as demais.
+Estamos restringindo as rotas porque não utilizaremos as demais.
+
+Repare que estamos criando recomendações alinhadas a artigos, assim criamos uma camada MVC filha. E só conseguiremos ter recomendações relacionadas a um artigo pai.
+
 
 ##### Restart the server
 

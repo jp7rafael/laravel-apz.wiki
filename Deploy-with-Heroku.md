@@ -113,7 +113,7 @@ Heroku addons são serviços que possuem um integração com o servidor do Herok
 
 Utilizaremos o heroku-postgresql como nosso banco de dados e heroku-redis como nosso servidor redis.
 
-O Heroku não tem suporte ao banco de dados SQLite, pois ele não possuí um sistema de dados persistente. A cada novo deploy para o Heroku, uma nova maquina é alocada para rodar a aplicação, e todos os dados são descartados.
+O Heroku não tem suporte ao banco de dados SQLite, pois ele não possui um sistema de dados persistente. A cada novo deploy para o Heroku, uma nova máquina é alocada para rodar a aplicação, e todos os dados são descartados. Por isso, utilizaremos o Postgres como banco de dados.
 
 ##### Get Postgres and Redis connection info
 
