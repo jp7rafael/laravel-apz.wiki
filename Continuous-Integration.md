@@ -121,7 +121,7 @@ selenium-server
 vendor/bin/codecept run --coverage --coverage-xml --env=testing
 ```
 
-Executamos os testes com os parâmentros para gerar a cobertura do código e especificamos o formato desejado. Os testes demoraram um pouco mais que o comum para finalizarem.
+Executamos os testes com os parâmetros para gerar a cobertura do código e especificamos o formato desejado. Os testes demoraram um pouco mais que o comum para finalizarem.
 
 ```bash
 ...
@@ -192,7 +192,7 @@ exclude_paths:
  - "vendor/*"
 ```
 
-Apenas queremos que ele teste nosso código, então eliminamos dependêcias e códigos gerados.
+Apenas queremos que ele teste nosso código, então eliminamos dependências e códigos gerados.
 
 ##### Add Code Climate test reporter with composer
 
@@ -215,7 +215,7 @@ Test coverage data sent.
 ![Codeclimate status](https://raw.githubusercontent.com/wiki/jp7internet/laravel-apz/images/codeclimate-feed.png)
 
 
-Vamos automatizar a execução dos testes através do codeship.
+Vamos automatizar a execução dos testes através do Codeship.
 
 ##### Get Selenium script for Codeship
 
@@ -263,7 +263,7 @@ bower install --config.interactive=false
 ## Compile assets
 gulp --production
 
-Quando executamos o gulp com o parâmetro production estamos permitindo a minificação dos arquivos. Minificação é uma técnica que remove todos os carecteres não necessários, como espaços em branco, novas linas, comentários, etc. Ele faz com que os arquivos possuam um tamanho menor, porém deixa mais difícil a depuração do código.
+Quando executamos o gulp com o parâmetro production estamos permitindo a minificação dos arquivos. Minificação é uma técnica que remove todos os carecteres não necessários, como espaços em branco, novas linhas, comentários, etc. Ele faz com que os arquivos possuam um tamanho menor, porém deixa mais difícil a depuração do código.
 
 ## Database
 touch storage/testing.sqlite

@@ -39,7 +39,7 @@ nano resources/views/layouts/html.blade.php
 </html>
 ```
 
-Yeld específica o ponto no qual o conteúdo de @section será renderizado.
+Yield específica o ponto no qual o conteúdo de @section será renderizado.
 
 ##### Add the follow block to all views
 

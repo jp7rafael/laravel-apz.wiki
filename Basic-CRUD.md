@@ -63,7 +63,7 @@ Definimos os campos que podem ser alterados fora do modelo.
 php artisan tinker
 ```
 
-Comando que incia o terminal com o ambiente de sua aplicação.
+Comando que inicia o terminal com o ambiente de sua aplicação.
 
 ```bash
 App\Article::create(['title' => 'Article Title', 'content' => 'Article Content']);
@@ -144,7 +144,7 @@ class ArticlesController extends Controller
 ```
 Aqui estamos utilizando o model bind definido no passo anterior. Então, quando ocorrer uma requisição a articles/1, o framework irá criar um objeto ($article) do tipo artigo cujo ID seja 1.
 
-Aqui definimos os métodos REST para manipulação dos dados de uma artigo:
+Aqui definimos os métodos REST para manipulação dos dados de um artigo: 
 * Index - Exibe todos artigos.
 * Store - Cria uma artigo.
 * Show - Exibe um artigo.

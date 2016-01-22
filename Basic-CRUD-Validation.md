@@ -58,7 +58,7 @@ class ArticlesController extends Controller
 }
 ```
 
-No lugar da request genérica estamos utilizando a que acamos de criar. Ela contém a validação dos campos para o nosso modelo.
+No lugar da request genérica estamos utilizando a que acabamos de criar. Ela contém a validação dos campos para o nosso modelo.
 
 ##### Try to create invalid article using cURL
 

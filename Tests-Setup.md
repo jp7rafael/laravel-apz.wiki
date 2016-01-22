@@ -15,7 +15,7 @@ if (!empty($argv) && in_array('--env=testing', $argv)) {
 return $app;
 ```
 
-Estamos carregando as variáveis de ambiente do .env.testing ao invés .env (padrão). Assim, conseguimos diferenciar as configurações para o ambiente de teste quando necessário.
+Estamos carregando as variáveis de ambiente do .env.testing em vez de .env (padrão). Assim, conseguimos diferenciar as configurações para o ambiente de teste quando necessário.
 
 ##### Copy env file for test environment
 
@@ -35,7 +35,7 @@ APP_ENV=testing
 SQLITE_FILE=testing.sqlite
 ```
 
-É uma boa prática ter um banco de dados apenas para testes, para garantir melhor isolamento dos dados durantes os testes.
+É uma boa prática ter um banco de dados apenas para testes, para garantir melhor isolamento dos dados durante os testes.
 
 ##### Change database with environment variable
 

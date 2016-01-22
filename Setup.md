@@ -7,7 +7,7 @@ Abra o terminal para começarmos.
 ```bash
 composer create-project laravel/laravel laravel-apz --prefer-dist
 ```
-Composer é ferramenta de geraciamento de dependências para o PHP. O comando é utilizado para criar um projeto a partir do pacote do laravel.
+Composer é ferramenta de gerenciamento de dependências para o PHP. O comando é utilizado para criar um projeto a partir do pacote do Laravel. 
 
 Laravel-apz é o nome dado ao projeto de nosso tutorial. Utilizamos o parâmetro "prefer-dist" porque queremos a versão mais estável do pacote.
 
@@ -27,7 +27,7 @@ nano .gitignore
 .env*
 !.env.example
 ```
-.env é um arquivo que contém as variaveis de ambientes necessárias para nossa aplicação. Não é uma boa prática coloca-lô no controle de versão, visto que o arquivo pode conter senhas.
+.env é um arquivo que contém as variáveis de ambientes necessárias para nossa aplicação. Não é uma boa prática colocá-lo no controle de versão, visto que o arquivo pode conter senhas.
 
 ##### Change default database to sqlite
 
@@ -101,7 +101,7 @@ nano app/Http/Middleware/VerifyCsrfToken.php
     }
 ```
 
-CSRF Token é uma tecnica utilizada para garantir que autenticidade da requisição, e assim evitar ataques [CSRF] (https://en.wikipedia.org/wiki/Cross-site_request_forgery). Para falicitar o processo não utilizaremos o token em requisições JSON.
+CSRF Token é uma técnica utilizada para garantir que autenticidade da requisição, e assim evitar ataques [CSRF] (https://en.wikipedia.org/wiki/Cross-site_request_forgery). Para facilitar o processo não utilizaremos o token em requisições JSON.
 
 ##### Add options to configure log and url through env
 
@@ -117,7 +117,7 @@ nano config/app.php
     ...
 ```
 
-Definimos os nomes da variaveis de ambiente para essas configurações.
+Definimos os nomes das variáveis de ambiente para essas configurações.
 
 ##### Start Laravel server
 

@@ -6,9 +6,9 @@
 bower install jquery --save
 bower install jquery-ujs --save
 ```
-JQuery é uma biblioteca JavaScript que simplifica as operações client side.
+JQuery é uma biblioteca JavaScript que simplifica as operações client-side.
 
-JQuery UJS é um biblioteca de suporte a JavaScript não intrusivo. Tem como objetivo separar o JavaScript da estrutura front-end.
+JQuery UJS é uma biblioteca de suporte a JavaScript não intrusivo. Tem como objetivo separar o JavaScript da estrutura front-end.
 
 ##### Add template for ajax requests
 
@@ -36,7 +36,7 @@ nano resources/views/shared/modal.blade.php
 </div>
 ```
 
-Modal é um modelo HTML de um dialogo pop-up.
+Modal é um modelo HTML de um diálogo pop-up.
 
 ##### Add modal and app scripts to HTML layout
 
@@ -80,7 +80,7 @@ class AppServiceProvider extends ServiceProvider
 
 Aqui manteremos o template HTML como padrão, mas adicionaremos a possibilidade de utilizar outro template se a requisição for AJAX.
 
-AJAX é uma maneira de enviar requisições assincronas utilizando o JavaScript. Removendo a necessidade de recarregar a página para completar a operação. 
+AJAX é uma maneira de enviar requisições assíncronas utilizando o JavaScript. Removendo a necessidade de recarregar a página para completar a operação. 
 
 ##### Set data-remote true in the New Article button
 
@@ -97,7 +97,7 @@ nano resources/views/articles/index.blade.php
     ...
 ```
 
-data-remote é a estrutura que ativa o funcionamento JavaScript não intrusivo. Com este atributo marcado com "true", o JQuery UJS irá automáticamente enviar as requisições utilizando AJAX.
+data-remote é a estrutura que ativa o funcionamento JavaScript não intrusivo. Com este atributo marcado com "true", o JQuery UJS irá automaticamente enviar as requisições utilizando AJAX.
 
 ##### Set data-remote dynamically for create article form
 

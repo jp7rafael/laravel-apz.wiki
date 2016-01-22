@@ -77,7 +77,7 @@ nano bower.json
 ```bash
 bower install bootstrap-sass --save
 ```
-O parâmentro save é utilizado para colocar a dependência no arquivo bower.json. Caso contrário ele apenas instalaria o pacote.
+O parâmetro save é utilizado para colocar a dependência no arquivo bower.json. Caso contrário ele apenas instalaria o pacote.
 
 ##### Uncomment Bootstrap line and change to Bower path
 

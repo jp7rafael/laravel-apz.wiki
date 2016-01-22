@@ -77,7 +77,7 @@ class WeatherProvider extends ServiceProvider
 }
 ```
 
-Utilizamos o view composer para carregar os dados de tempo em nossa view.
+Utilizamos o view composer para carregar os dados de tempo no partial do menu de navegação.
 
 ##### Add weather service provider in the app
 
@@ -125,6 +125,8 @@ gulp
 php artisan make:console WeatherUpdate --command=weather:update
 ```
 
+O parâmetro command define como será chamado o comando. Assim, podemos atualizar os dados de tempo pelo terminal ao executar "php artisan weather:update".
+
 ##### Update description and call WeatherApi
 
 ```bash
@@ -155,8 +157,6 @@ class WeatherUpdate extends Command
     }
 }
 ```
-
-Este comando atualiza o cache dos dados de tempo utilizando nossa classe. 
 
 ##### Schedule weather update command
 
@@ -217,7 +217,7 @@ nano .env
 CACHE_DRIVER=redis
 ```
 
-Por questão de performance utilizaremos o Redis para armazenar o cache.
+Por questão de performance escolhemos utilizar Redis para armazenar o cache ao invés de salvar em um arquivo (padrão do framework).
 
 ##### Run redis server
 

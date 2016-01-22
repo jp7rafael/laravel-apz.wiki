@@ -12,9 +12,9 @@ Mail::queue('emails.article', ['article' => $article], function ($message) use (
 ...
 ```
 
-Enviar e-mails diretamente na aplicação é uma tarefa que pode consumir um grande tempo, visto que depende de uma requisição externa para envio da menssagem. Por isso, uma boa prática é fazer com que está tarefa seja processada mais tarde em segundo plano.
+Enviar e-mails diretamente na aplicação é uma tarefa que pode consumir um grande tempo, visto que depende de uma requisição externa para envio da mensagem. Por isso, uma boa prática é fazer com que está tarefa seja processada mais tarde em segundo plano. 
 
-Para isso salvamos nossa tarefa em uma fila de Jobs a serem realizados. Quando o job é completado ele é removido da fila. Caso ele falhe ele será reinserido na fila para uma nova tentaiva, quando atinge o número máximo de tentativas ele também é removido da fila.
+Para isso salvamos nossa tarefa em uma fila de Jobs a serem realizados. Quando o job é completado ele é removido da fila. Caso ele falhe ele será reinserido na fila para uma nova tentativa, quando atinge o número máximo de tentativas ele é removido da fila.
 
 ##### Install Redis server
 
@@ -30,7 +30,7 @@ Redis é um tipo de servidor para armazenamento de dados, que utiliza o modelo c
 composer require predis/predis
 ```
 
-predis é um cliente Redis para PHP.
+Predis é um cliente Redis para PHP.
 
 ##### Set Redis as queue driver
 
@@ -104,6 +104,8 @@ tail storage/logs/laravel.log
 ```bash
 echo 'dump.rdb' >> .gitignore
 ```
+
+Não colocaremos no controle de versão os dados, porque eles são dinâmicos.
 
 ##### Add queue with Redis to Git
 

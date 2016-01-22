@@ -126,7 +126,7 @@ nano resources/views/articles/index.blade.php
 ```
 
 * link_to_route cria um link para uma determinada rota.
-* Form open e close gera o HTML do formulário.
+* Form open e close geram o HTML do formulário.
 
 ##### Create view for show action
 

@@ -12,7 +12,7 @@ nano tests/_data/weather_test.json
 
 As condições que o teste é executado influenciam em sua resposta. Neste momento iremos simular o caso em que o servidor retorne uma resposta correta dos dados de temperatura. Para garantir tal condição estamos utilizando um arquivo JSON que simula o servidor.
 
-Não devemos confiar no servidor original, ele pode demorar muito para responder. Isso aumentaria o tempo de espera para execução dos testes e/ou ocasionaria a falha no teste.
+Não devemos confiar no servidor original, ele pode demorar muito para responder. Isso aumentaria o tempo de espera de execução dos testes e/ou ocasionaria a falha no teste.
 
 ##### Generate test for WeatherApi
 
@@ -72,9 +72,8 @@ class WeatherApiTest extends \Codeception\TestCase\Test
 }
 ```
 
-testUpdateFromApiWeather verifica se nossa API está recurando as informações corretamente. Para isso, utilizamos nossa Api com o JSON do teste.
-
-testCache confere se as informações no cache estão de acordo com a ultima atualização. Apenas verificamos se a data da nova instância conhecide com a data de atualização.
+* testUpdateFromApiWeather: verifica se nossa API está recuperando as informações corretamente. Para isso, utilizamos nossa API com o JSON do teste.
+* testCache: confere se as informações no cache estão de acordo com a ultima atualização. Apenas verificamos se a data da nova instância coincide com a data de atualização.
 
 ##### Run Redis server
 
@@ -126,7 +125,7 @@ $factory->define(App\Article::class, function ($faker) {
 });
 ```
 
-A fim de garantir que existam Artigos e Autores para serem utilizados nos testes, criamos model factories que irão construir objetos conforme as especificações atribuídas. Assim, conseguimos eleminar a necessidade de criar um novo objeto em cada teste em que é preciso determinado Artigo ou Autor.
+A fim de garantir que existam Artigos e Autores para serem utilizados nos testes, criamos model factories que irão construir objetos conforme as especificações atribuídas. Assim, conseguimos eliminar a necessidade de criar um novo objeto em cada teste em que é preciso determinado Artigo ou Autor. 
 
 Aqui fazemos o uso de um de um objeto faker que nos proverá dados da maneira que precisamos. Assim, podemos garantir que os dados respeitem certas condições (necessárias para o teste), sem que seja preciso deixá-los de forma fixa na Factory.
 
@@ -213,9 +212,9 @@ class AuthorControllerCest
 }
 ```
 
-_before é uma metodo especial executado antes de cada teste. Utilizamos ele para garantir que o banco de dados esteja vazio e que nossa requisição peça um JSON.
+_before é um método especial executado antes de cada teste. Utilizamos ele para garantir que o banco de dados esteja vazio e nossa requisição peça um JSON. 
 
-Os testes consistem em criar e editar um autor que cumpra os requisitos da validação e um que não. Verificamos se os JSONs das respostas contém o autor inserido/alterado (quando válidas) e se não tem (quando inválidas). 
+Os testes consistem em criar e editar um autor, um respeitando os requisitos da validação e outro não. Verificamos se os JSONs das respostas contém o autor inserido/alterado (quando válidas) e se não tem (quando inválidas). 
 
 ##### Run the server
 
@@ -254,6 +253,6 @@ git add .
 git commit -m "Add functional tests"
 ```
 
-Para não deixar o tutorial demasiadamente longo, não faremos testes para todo o sistema. Porém, é recomendável que se tenha corbertura para grande parte do código.
+Para não deixar o tutorial demasiadamente longo, não faremos testes para todo o sistema. Porém, é recomendável que se tenha cobertura para grande parte do código.
 
 ##### Next step: [Acceptance Tests](https://github.com/jp7internet/laravel-apz/wiki/Acceptance-Tests)

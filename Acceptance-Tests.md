@@ -19,7 +19,7 @@ modules:
         - \Helper\Acceptance
 ```
 
-Para os testes de aceitação é necessário especificar o URL e o browser que será utlizado. Configuramos a mesma URL do artisan serve, e definimos o firefox como browser porque não necessita de configurações extras.
+Para os testes de aceitação é necessário especificar o URL e o browser que será utilizado. Configuramos a mesma URL do artisan serve, e definimos o Firefox como browser porque ele não necessita de configurações extras.
 
 ##### Install Selenium server with brew
 
@@ -161,7 +161,7 @@ class ArticleCest
 }
 ```
 
-Esse teste segue a mesma ideia aprezentada nos testes funcionais para autor. Porém desta vez estamos lidando com os artigos e realizamos as operações pela interface. Aqui queremos validar todas as partes de nossa implementação, inclusive a view.
+Esse teste segue a mesma ideia apresentada nos testes funcionais para autor. Porém desta vez realizamos as operações pela interface. Aqui queremos validar todas as partes de nossa implementação, inclusive a view.
 
 Foram utilizados seletores CSS para localização dos elementos a serem manipulados.
 
